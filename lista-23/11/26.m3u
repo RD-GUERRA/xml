@@ -1,8 +1,5 @@
 #EXTM3U
-# Lista unificada de canales IPTV en español
-# Países: AR, BO, CL, CO, CR, CU, DO, EC, SV, GQ, GT, HN, MX, NI, PA, PY, PE, PR, ES, UY, VE
-# Generada por IamJony (https://github.com/IamJony)
-# Fecha: 2026-11-24 02:31:53.830351
+#canales IPTV en español
 
 #EXTINF:-1 tvg-id="3CatCameresdeltemps.es@SD" tvg-logo="https://i.imgur.com/zXy2kbe.png" group-title="🇪🇸 España",3Cat Cameres del temps (1080p)
 https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
