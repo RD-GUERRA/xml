@@ -1,0 +1,28 @@
+{
+  "api": "LaMovie (lamovie.org) Scraper & Extractor",
+  "base": "https://lamovie.org",
+  "developer": {
+    "facebook": "https://www.facebook.com/jjma49/",
+    "telegram": "https://t.me/GATESCCN"
+  },
+  "endpoints": {
+    "uso": "https://lamoviebot.tvymas.workers.dev/?uso",
+    "peliculas": "https://lamoviebot.tvymas.workers.dev/peliculas",
+    "peliculas_page": "https://lamoviebot.tvymas.workers.dev/peliculas?page={N}",
+    "pelicula_detalle": "https://lamoviebot.tvymas.workers.dev/pelicula/{slug_o_id}",
+    "series": "https://lamoviebot.tvymas.workers.dev/series",
+    "series_page": "https://lamoviebot.tvymas.workers.dev/series?page={N}",
+    "serie_detalle": "https://lamoviebot.tvymas.workers.dev/serie/{slug_o_id}",
+    "serie_episodio": "https://lamoviebot.tvymas.workers.dev/serie/{slug_o_id}/{temporada}/{episodio}",
+    "animes": "https://lamoviebot.tvymas.workers.dev/animes",
+    "animes_page": "https://lamoviebot.tvymas.workers.dev/animes?page={N}",
+    "anime_detalle": "https://lamoviebot.tvymas.workers.dev/anime/{slug_o_id}",
+    "anime_episodio": "https://lamoviebot.tvymas.workers.dev/anime/{slug_o_id}/{temporada}/{episodio}",
+    "generos": "https://lamoviebot.tvymas.workers.dev/generos",
+    "genero_items": "https://lamoviebot.tvymas.workers.dev/generos/{tipo}/{genero}?page={N}",
+    "search": "https://lamoviebot.tvymas.workers.dev/search?q={texto}&page={N}",
+    "streamurl": "https://lamoviebot.tvymas.workers.dev/streamurl?url={embed_url}",
+    "streamproxy": "https://lamoviebot.tvymas.workers.dev/streamproxy?url={m3u8_url}&ref={referer}"
+  },
+  "tmdb": "Metadatos enriquecidos con TMDB (tmdb_id, poster, rating, overview, géneros)"
+}
