@@ -13,7 +13,7 @@ http://45.186.254.75:8000/play/a0en/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Latin America
+#EXTINF:-1 tvg-id="ESPN.INTERNACIONAL.cl.movistar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Latin America
 http://190.108.83.69:8000/play/a03s/index.m3u8
 
 
@@ -90,7 +90,7 @@ http://181.78.12.119:16123/play/ch13/index.m3u8
 #EXTINF:-1 tvg-id="Ranchenato tv" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/Ranchenato.png/revision/latest?cb=20210517024555&path-prefix=es" group-title="Musica",Ranchenato tv
 http://181.78.12.119:16123/play/ch15/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.INTERNACIONAL.cl.movistar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN 1
+#EXTINF:-1 tvg-id="ESPN.INTERNACIONAL.cl.movistar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN
 http://181.78.12.119:16123/play/ch16/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2.cl.movistar" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 2
