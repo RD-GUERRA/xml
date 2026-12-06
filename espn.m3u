@@ -6,8 +6,12 @@ http://45.186.254.75:8000/play/a01a/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/250px-ATV_Sur_-_2018_logo_%28final%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",ATV Sur
 http://45.186.254.75:8000/play/a0ab/index.m3u8
 
+
+
 #EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports",DSports
 http://45.186.254.75:8000/play/a0en/index.m3u8
+
+
 
 #EXTINF:-1 tvg-id="ESPN.INTERNACIONAL.cl.movistar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Latin America
 http://190.108.83.69:8000/play/a03s/index.m3u8
@@ -16,14 +20,19 @@ http://190.108.83.69:8000/play/a03s/index.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a08q/index.m3u8
 
+
+
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 2 Latin America Chile
 http://190.108.83.69:8000/play/a0an/index.m3u8
+
 
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Latin America Colombia (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 
+
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Sports",ESPN 4 (1080p)
 http://181.78.197.59:8000/play/a07n/index.m3u8
+
 
 
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@Chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Sports",ESPN 5 Latin America (1080p)
@@ -131,4 +140,13 @@ http://181.78.12.119:16123/play/ch35/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleislas" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPORDRLZNeEzMT5jhlYrcVP3CuGa7VykVkn8WdWCXnQ&s=10" group-title="Programacion General",Teleislas
 http://181.78.12.119:16123/play/ch37/index.m3u8
+
+#EXTINF:-1 tvg-id="Enlace" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpBAAwz2IDGaY9bWK9Kec2r4lJRB6nCx4EGeuympwZ&s" group-title="Religioso",Enlace
+http://181.78.12.119:16123/play/ch38/index.m3u8
+
+#EXTINF:-1 tvg-id="Cristovision" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW8ZG1LdQHx7Mv_RRRgFhvysRmwGm4rkTpZOzGLXAYq7n5cQcFziQQ0A&s" group-title="Religioso",Cristovision
+http://181.78.12.119:16123/play/ch39/index.m3u8
+
+#EXTINF:-1 tvg-id="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/New_EWTN_logo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="Religioso",EWTN
+http://181.78.12.119:16123/play/ch40/index.m3u8
 
