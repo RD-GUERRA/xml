@@ -111,31 +111,31 @@ http://181.78.12.119:16123/play/ch22/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Investigation.Discovery.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/250px-InvestigationDiscoveryLogo2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery ID
 http://181.78.12.119:16123/play/ch23/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery Turbo" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/250px-Discovery_Turbo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Turbo
+#EXTINF:-1 tvg-id="Canal.Discovery.Turbo.(LatinoamÃ©rica).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/250px-Discovery_Turbo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Turbo
 http://181.78.12.119:16123/play/ch24/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery home&health" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/250px-Discovery_Home_%26_Health_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Home&Health
+#EXTINF:-1 tvg-id="Discovery.home&health.us@Panregional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/250px-Discovery_Home_%26_Health_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Home&Health
 http://181.78.12.119:16123/play/ch25/index.m3u8
 
-#EXTINF:-1 tvg-id="TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/250px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLC
+#EXTINF:-1 tvg-id="Canal.TLC.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/250px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLC
 http://181.78.12.119:16123/play/ch26/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Elgourmet.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/120px-El_Gourmet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",El Gourmet
 http://181.78.12.119:16123/play/ch27/index.m3u8
 
-#EXTINF:-1 tvg-id="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/250px-Food_Network_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Food Network
+#EXTINF:-1 tvg-id="Food.Network.us@Panregional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/250px-Food_Network_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Food Network
 http://181.78.12.119:16123/play/ch28/index.m3u8
 
-#EXTINF:-1 tvg-id="Animal Planet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/250px-2018_Animal_Planet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Animal Planet
+#EXTINF:-1 tvg-id="Canal.Animal.Planet.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/250px-2018_Animal_Planet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Animal Planet
 http://181.78.12.119:16123/play/ch29/index.m3u8
 
-#EXTINF:-1 tvg-id="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/250px-Natgeologo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",NATGEO
+#EXTINF:-1 tvg-id="Canal.National.Geographic.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/250px-Natgeologo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",NATGEO
 http://181.78.12.119:16123/play/ch30/index.m3u8
 
 #EXTINF:-1 tvg-id="Cristiweb" tvg-logo="https://cristiweb.com/wp-content/uploads/2026/04/pcw.png" group-title="Religioso",Cristiweb
 http://181.78.12.119:16123/play/ch33/index.m3u8
 
-#EXTINF:-1 tvg-id="Pasiones" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/250px-Pasiones_Tv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Pasiones
+#EXTINF:-1 tvg-id="Canal.Pasiones.(LatinoamÃ©rica).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/250px-Pasiones_Tv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Pasiones
 http://181.78.12.119:16123/play/ch35/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleislas" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPORDRLZNeEzMT5jhlYrcVP3CuGa7VykVkn8WdWCXnQ&s=10" group-title="Programacion General",Teleislas
