@@ -48,7 +48,7 @@ http://190.108.83.69:8000/play/a04h/index.m3u8
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 Chile
 http://190.108.83.69:8000/play/a02w/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.TNT.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/TNT_Sports_%282023%29.svg/330px-TNT_Sports_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",TNT Sports Chile
+#EXTINF:-1 tvg-id="Canal.TNT.Sport.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/TNT_Sports_%282023%29.svg/330px-TNT_Sports_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",TNT Sports Premium Chile
 http://190.108.83.69:8000/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="Sports",ESPN 7 Chile
@@ -96,13 +96,13 @@ http://181.78.12.119:16123/play/ch17/index.m3u8
 #EXTINF:-1 tvg-id="Canal.ESPN.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN Chile
 http://181.78.12.119:16123/play/ch16/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@Panregional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/250px-ESPN3_Logo.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 3 chile
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/250px-ESPN3_Logo.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 3 chile
 http://181.78.12.119:16123/play/ch18/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/250px-ESPN_7_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 7
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/250px-ESPN_7_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 7 Chile
 http://181.78.12.119:16123/play/ch20/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@Argentina" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@Argentina" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 Chile
 http://181.78.12.119:16123/play/ch21/index.m3u8
 
 #EXTINF:-1 tvg-id="Discovery Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/250px-2019_Discovery_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery
