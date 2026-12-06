@@ -3,7 +3,7 @@
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/330px-Nickelodeon_2023_logo_%28outline%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Nickelodeon
 http://45.186.254.75:8000/play/a01a/index.m3u8
 
-#EXTINF:-1 tvg-id="ATV_Sur.us@Peru tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/250px-ATV_Sur_-_2018_logo_%28final%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",ATV Sur
+#EXTINF:-1 tvg-id="ATV_Sur.us@Peru" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/250px-ATV_Sur_-_2018_logo_%28final%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",ATV Sur
 http://45.186.254.75:8000/play/a0ab/index.m3u8
 
 
@@ -72,7 +72,7 @@ http://181.78.12.119:16123/play/ch05/index.m3u8
 #EXTINF:-1 tvg-id="Canal Infantil" tvg-logo="https://static.wikia.nocookie.net/doblaje/images/5/5f/Canal_Infantil.png/revision/latest/scale-to-width-down/250?cb=20230419185326&path-prefix=es" group-title="Infantil",Canal Infantil
 http://181.78.12.119:16123/play/ch06/index.m3u8
 
-#EXTINF:-1 tvg-id="Star Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/250px-Star_Channel_2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Star Channel
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/250px-Star_Channel_2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Star Channel
 http://181.78.12.119:16123/play/ch07/index.m3u8
 
 #EXTINF:-1 tvg-id="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/250px-FX_International_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",FX
@@ -105,10 +105,10 @@ http://181.78.12.119:16123/play/ch20/index.m3u8
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@Argentina" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 Chile
 http://181.78.12.119:16123/play/ch21/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/250px-2019_Discovery_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery
+#EXTINF:-1 tvg-id="Canal.Discovery.Channel.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/250px-2019_Discovery_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery
 http://181.78.12.119:16123/play/ch22/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery ID" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/250px-InvestigationDiscoveryLogo2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery ID
+#EXTINF:-1 tvg-id="Canal.Investigation.Discovery.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/250px-InvestigationDiscoveryLogo2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery ID
 http://181.78.12.119:16123/play/ch23/index.m3u8
 
 #EXTINF:-1 tvg-id="Discovery Turbo" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/250px-Discovery_Turbo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Turbo
@@ -120,7 +120,7 @@ http://181.78.12.119:16123/play/ch25/index.m3u8
 #EXTINF:-1 tvg-id="TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/250px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLC
 http://181.78.12.119:16123/play/ch26/index.m3u8
 
-#EXTINF:-1 tvg-id="El Gourmet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/120px-El_Gourmet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",El Gourmet
+#EXTINF:-1 tvg-id="Canal.Elgourmet.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/120px-El_Gourmet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",El Gourmet
 http://181.78.12.119:16123/play/ch27/index.m3u8
 
 #EXTINF:-1 tvg-id="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/250px-Food_Network_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Food Network
