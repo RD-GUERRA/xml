@@ -132,3 +132,12 @@ http://181.78.12.119:16123/play/ch29/index.m3u8
 #EXTINF:-1 tvg-id="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/250px-Natgeologo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",NATGEO
 http://181.78.12.119:16123/play/ch30/index.m3u8
 
+#EXTINF:-1 tvg-id="Cristiweb" tvg-logo="https://cristiweb.com/wp-content/uploads/2026/04/pcw.png" group-title="Religioso",Cristiweb
+http://181.78.12.119:16123/play/ch33/index.m3u8
+
+#EXTINF:-1 tvg-id="Pasiones" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/250px-Pasiones_Tv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Pasiones
+http://181.78.12.119:16123/play/ch35/index.m3u8
+
+#EXTINF:-1 tvg-id="Teleislas" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPORDRLZNeEzMT5jhlYrcVP3CuGa7VykVkn8WdWCXnQ&s=10" group-title="Programacion General",Teleislas
+http://181.78.12.119:16123/play/ch37/index.m3u8
+
