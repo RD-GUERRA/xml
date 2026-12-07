@@ -6,25 +6,17 @@ http://45.186.254.75:8000/play/a01a/index.m3u8
 #EXTINF:-1 tvg-id="ATV.Sur.us@Peru" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/250px-ATV_Sur_-_2018_logo_%28final%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",ATV Sur
 http://45.186.254.75:8000/play/a0ab/index.m3u8
 
-
-
 #EXTINF:-1 tvg-id="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports",DSports
 http://45.186.254.75:8000/play/a0en/index.m3u8
-
-
 
 #EXTINF:-1 tvg-id="ESPN.INTERNACIONAL.cl.movistar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Chile
 http://190.108.83.69:8000/play/a03s/index.m3u8
 
-
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Chile
 http://181.78.211.244:8005/play/a08q/index.m3u8
 
-
-
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 2 Chile
 http://190.108.83.69:8000/play/a0an/index.m3u8
-
 
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Chile
 http://38.211.118.56:50002/play/a0fa/index.m3u8
@@ -33,11 +25,8 @@ http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Sports",ESPN 4 Chile
 http://181.78.197.59:8000/play/a07n/index.m3u8
 
-
-
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@Chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Sports",ESPN 5 Chile
 http://181.78.12.119:16123/play/ch19/index.m3u8
-
 
 #EXTINF:-1 tvg-id="ESPN Premium • Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN Premium Chile
 http://190.108.83.69:8000/play/a03w/index.m3u8
@@ -165,5 +154,11 @@ http://181.78.12.119:16123/play/ch44/index.m3u8
 #EXTINF:-1 tvg-id="Canal.TLNovelas.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tlnovelas_logo_2021.png/120px-Tlnovelas_logo_2021.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLNovelas
 http://181.78.12.119:16123/play/ch45/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Golden.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/250px-Canal_Golden_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Golden
+#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/250px-Canal_Golden_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Golden
 http://181.78.12.119:16123/play/ch46/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.Golden.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Golden_Edge_Logo_2020.png/250px-Golden_Edge_Logo_2020.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Golden Edge
+http://181.78.12.119:16123/play/ch47/index.m3u8
+
+#EXTINF:-1 tvg-id="Cine.Premium" tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-PREMIUM.png" group-title="Programacion General",Cine Premium
+http://181.78.12.119:16123/play/ch49/index.m3u8
