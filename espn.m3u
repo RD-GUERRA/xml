@@ -1,9 +1,9 @@
 #EXTM3U 
 
-#EXTINF:-1 tvg-id="Canal.Nickelodeon.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/330px-Nickelodeon_2023_logo_%28outline%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Nickelodeon
+#EXTINF:-1 tvg-id="Canal.Nickelodeon.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/330px-Nickelodeon_2023_logo_%28outline%29.svg.png" group-title="Infantil",Nickelodeon
 http://45.186.254.75:8000/play/a01a/index.m3u8
 
-#EXTINF:-1 tvg-id="ATV.Sur.us@Peru" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/250px-ATV_Sur_-_2018_logo_%28final%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",ATV Sur
+#EXTINF:-1 tvg-id="ATV.Sur.us@Peru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/250px-ATV_Sur_-_2018_logo_%28final%29.png" group-title="Programacion General",ATV Sur
 http://45.186.254.75:8000/play/a0ab/index.m3u8
 
 #EXTINF:-1 tvg-id="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports",DSports
@@ -15,7 +15,7 @@ http://190.108.83.69:8000/play/a03s/index.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Chile
 http://181.78.211.244:8005/play/a08q/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 2 Chile
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Chile
 http://190.108.83.69:8000/play/a0an/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Chile
@@ -34,7 +34,7 @@ http://190.108.83.69:8000/play/a03w/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Sports",ESPN 4 Chile
 http://190.108.83.69:8000/play/a04h/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 Chile
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@Chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 Chile
 http://190.108.83.69:8000/play/a02w/index.m3u8
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/TNT_Sports_%282023%29.svg/330px-TNT_Sports_%282023%29.svg.png" group-title="Sports",TNT Sports Premium Chile
@@ -46,85 +46,85 @@ http://190.108.83.69:8000/play/a049/index.m3u8
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Sports",ESPN 5 Chile
 http://190.108.83.69:8000/play/a032/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Baby.TV.(LatinoamÃ©rica).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/BabyTV_text_logo.svg/250px-BabyTV_text_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Baby tv
+#EXTINF:-1 tvg-id="Canal.Baby.TV.(LatinoamÃ©rica).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/BabyTV_text_logo.svg/250px-BabyTV_text_logo.svg.png" group-title="Infantil",Baby tv
 http://181.78.12.119:16123/play/ch01/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Discovery.Kids.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Discovery_Kids_2021_2D_Gradient.svg/250px-Discovery_Kids_2021_2D_Gradient.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Discovery Kids
+#EXTINF:-1 tvg-id="Canal.Discovery.Kids.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Discovery_Kids_2021_2D_Gradient.svg/250px-Discovery_Kids_2021_2D_Gradient.svg.png" group-title="Infantil",Discovery Kids
 http://181.78.12.119:16123/play/ch02/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Disney.Channel.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/250px-2024_Disney_Channel_text_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Disney Channel
+#EXTINF:-1 tvg-id="Canal.Disney.Channel.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/250px-2024_Disney_Channel_text_logo.svg.png" group-title="Infantil",Disney Channel
 http://181.78.12.119:16123/play/ch03/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Disney.Junior.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/250px-2024_Disney_Jr._Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Disney jr
+#EXTINF:-1 tvg-id="Canal.Disney.Junior.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/250px-2024_Disney_Jr._Logo.svg.png" group-title="Infantil",Disney jr
 http://181.78.12.119:16123/play/ch05/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal Infantil" tvg-logo="https://static.wikia.nocookie.net/doblaje/images/5/5f/Canal_Infantil.png/revision/latest/scale-to-width-down/250?cb=20230419185326&path-prefix=es" group-title="Infantil",Canal Infantil
 http://181.78.12.119:16123/play/ch06/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/250px-Star_Channel_2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Star Channel
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/250px-Star_Channel_2020.svg.png" group-title="Programacion General",Star Channel
 http://181.78.12.119:16123/play/ch07/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.FX.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/250px-FX_International_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",FX
+#EXTINF:-1 tvg-id="Canal.FX.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/250px-FX_International_logo.svg.png" group-title="Programacion General",FX
 http://181.78.12.119:16123/play/ch08/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Cartoon.Network.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/250px-Cartoon_Network_2010_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Infantil",Cartoon Network
+#EXTINF:-1 tvg-id="Canal.Cartoon.Network.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/250px-Cartoon_Network_2010_logo.svg.png" group-title="Infantil",Cartoon Network
 http://181.78.12.119:16123/play/ch09/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Cinecanal.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/250px-CinecanalLA.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Cinecanal
+#EXTINF:-1 tvg-id="Canal.Cinecanal.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/250px-CinecanalLA.png" group-title="Programacion General",Cinecanal
 http://181.78.12.119:16123/play/ch10/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.AMC.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/250px-AMC_logo_2019.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",AMC
+#EXTINF:-1 tvg-id="Canal.AMC.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/250px-AMC_logo_2019.svg.png" group-title="Programacion General",AMC
 http://181.78.12.119:16123/play/ch13/index.m3u8
 
 #EXTINF:-1 tvg-id="Ranchenato tv" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/Ranchenato.png/revision/latest?cb=20210517024555&path-prefix=es" group-title="Musica",Ranchenato tv
 http://181.78.12.119:16123/play/ch15/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.ESPN.2.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 2 Chile
+#EXTINF:-1 tvg-id="Canal.ESPN.2.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/330px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Chile
 http://181.78.12.119:16123/play/ch17/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.ESPN.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Chile
 http://181.78.12.119:16123/play/ch16/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.ESPN.3.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/250px-ESPN3_Logo.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 3 chile
+#EXTINF:-1 tvg-id="Canal.ESPN.3.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/250px-ESPN3_Logo.png" group-title="Sports",ESPN 3 chile
 http://181.78.12.119:16123/play/ch18/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN 7 • América Latina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/250px-ESPN_7_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Sports",ESPN 7 America Latina
+#EXTINF:-1 tvg-id="ESPN 7 • América Latina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/250px-ESPN_7_logo.svg.png" group-title="Sports",ESPN 7 America Latina
 http://181.78.12.119:16123/play/ch20/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN 6 • América Latina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 America Latina
 http://181.78.12.119:16123/play/ch21/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Discovery.Channel.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/250px-2019_Discovery_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery
+#EXTINF:-1 tvg-id="Canal.Discovery.Channel.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/250px-2019_Discovery_logo.svg.png" group-title="Programacion General",Discovery
 http://181.78.12.119:16123/play/ch22/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Investigation.Discovery.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/250px-InvestigationDiscoveryLogo2020.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery ID
+#EXTINF:-1 tvg-id="Canal.Investigation.Discovery.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/250px-InvestigationDiscoveryLogo2020.svg.png" group-title="Programacion General",Discovery ID
 http://181.78.12.119:16123/play/ch23/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Discovery.Turbo.(LatinoamÃ©rica).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/250px-Discovery_Turbo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Turbo
+#EXTINF:-1 tvg-id="Canal.Discovery.Turbo.(LatinoamÃ©rica).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/250px-Discovery_Turbo_logo.svg.png" group-title="Programacion General",Discovery Turbo
 http://181.78.12.119:16123/play/ch24/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery.home&health.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/250px-Discovery_Home_%26_Health_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Discovery Home&Health
+#EXTINF:-1 tvg-id="Discovery.home&health.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/250px-Discovery_Home_%26_Health_logo.svg.png" group-title="Programacion General",Discovery Home&Health
 http://181.78.12.119:16123/play/ch25/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.TLC.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/250px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLC
+#EXTINF:-1 tvg-id="Canal.TLC.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/250px-TLC_logo_%282023%29.svg.png" group-title="Programacion General",TLC
 http://181.78.12.119:16123/play/ch26/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Elgourmet.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/120px-El_Gourmet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",El Gourmet
+#EXTINF:-1 tvg-id="Canal.Elgourmet.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/120px-El_Gourmet_logo.svg.png" group-title="Programacion General",El Gourmet
 http://181.78.12.119:16123/play/ch27/index.m3u8
 
-#EXTINF:-1 tvg-id="Food.Network.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/250px-Food_Network_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Food Network
+#EXTINF:-1 tvg-id="Food.Network.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/250px-Food_Network_logo.svg.png" group-title="Programacion General",Food Network
 http://181.78.12.119:16123/play/ch28/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Animal.Planet.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/250px-2018_Animal_Planet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Animal Planet
+#EXTINF:-1 tvg-id="Canal.Animal.Planet.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/250px-2018_Animal_Planet_logo.svg.png" group-title="Programacion General",Animal Planet
 http://181.78.12.119:16123/play/ch29/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.National.Geographic.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/250px-Natgeologo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",NATGEO
+#EXTINF:-1 tvg-id="Canal.National.Geographic.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/250px-Natgeologo.svg.png" group-title="Programacion General",NATGEO
 http://181.78.12.119:16123/play/ch30/index.m3u8
 
 #EXTINF:-1 tvg-id="Cristiweb" tvg-logo="https://cristiweb.com/wp-content/uploads/2026/04/pcw.png" group-title="Religioso",Cristiweb
 http://181.78.12.119:16123/play/ch33/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Pasiones.(Latinoamerica).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/250px-Pasiones_Tv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Pasiones
+#EXTINF:-1 tvg-id="Canal.Pasiones.(Latinoamerica).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/250px-Pasiones_Tv_logo.svg.png" group-title="Programacion General",Pasiones
 http://181.78.12.119:16123/play/ch35/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleislas" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPORDRLZNeEzMT5jhlYrcVP3CuGa7VykVkn8WdWCXnQ&s=10" group-title="Programacion General",Teleislas
@@ -136,28 +136,28 @@ http://181.78.12.119:16123/play/ch38/index.m3u8
 #EXTINF:-1 tvg-id="Cristovision" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW8ZG1LdQHx7Mv_RRRgFhvysRmwGm4rkTpZOzGLXAYq7n5cQcFziQQ0A&s" group-title="Religioso",Cristovision
 http://181.78.12.119:16123/play/ch39/index.m3u8
 
-#EXTINF:-1 tvg-id="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/New_EWTN_logo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="Religioso",EWTN
+#EXTINF:-1 tvg-id="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/New_EWTN_logo.jpg" group-title="Religioso",EWTN
 http://181.78.12.119:16123/play/ch40/index.m3u8
 
 #EXTINF:-1 tvg-id="La Kalle" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Programacion General",La Kalle
 http://181.78.12.119:16123/play/ch41/index.m3u8
 
-#EXTINF:-1 tvg-id="City TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",City TV
+#EXTINF:-1 tvg-id="City TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png" group-title="Programacion General",City TV
 http://181.78.12.119:16123/play/ch42/index.m3u8
 
-#EXTINF:-1 tvg-id="TeleSur" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/120px-TeleSUR_logo_%28textless%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Noticias",TeleSur
+#EXTINF:-1 tvg-id="TeleSur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/120px-TeleSUR_logo_%28textless%29.svg.png" group-title="Noticias",TeleSur
 http://181.78.12.119:16123/play/ch43/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Las.Estrellas.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Las Estrellas
+#EXTINF:-1 tvg-id="Canal.Las.Estrellas.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png" group-title="Programacion General",Las Estrellas
 http://181.78.12.119:16123/play/ch44/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.TLNovelas.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tlnovelas_logo_2021.png/120px-Tlnovelas_logo_2021.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLNovelas
+#EXTINF:-1 tvg-id="Canal.TLNovelas.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tlnovelas_logo_2021.png/120px-Tlnovelas_logo_2021.png" group-title="Programacion General",TLNovelas
 http://181.78.12.119:16123/play/ch45/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Golden.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/250px-Canal_Golden_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Golden
+#EXTINF:-1 tvg-id="Canal.Golden.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/250px-Canal_Golden_logo.svg.png" group-title="Programacion General",Golden
 http://181.78.12.119:16123/play/ch46/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Golden_Edge_Logo_2020.png/250px-Golden_Edge_Logo_2020.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Golden Edge
+#EXTINF:-1 tvg-id="Canal.Golden.Edge.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Golden_Edge_Logo_2020.png/250px-Golden_Edge_Logo_2020.png" group-title="Programacion General",Golden Edge
 http://181.78.12.119:16123/play/ch47/index.m3u8
 
 #EXTINF:-1 tvg-id="Cine.Premium" tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-PREMIUM.png" group-title="Programacion General",Cine Premium
@@ -181,14 +181,14 @@ http://181.78.12.119:16123/play/ch55/index.m3u8
 #EXTINF:-1 tvg-id="Mi.Musica.Popular" tvg-logo="https://static.wikia.nocookie.net/rarter/images/2/22/Iskskskskakak.png/revision/latest/scale-to-width-down/250?cb=20240430215639" group-title="Musica",Mi Musica Popular
 http://181.78.12.119:16123/play/ch56/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.De.Película.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/250px-DPel%C3%ADcula_2021.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",D Pelicula
+#EXTINF:-1 tvg-id="Canal.De.Película.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/250px-DPel%C3%ADcula_2021.svg.png" group-title="Programacion General",D Pelicula
 http://181.78.12.119:16123/play/ch57/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Caracol.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CaracolTV2025.png/250px-CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Caracol
+#EXTINF:-1 tvg-id="Canal.Caracol.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/CaracolTV2025.png/250px-CaracolTV2025.png" group-title="Programacion General",Caracol
 http://181.78.12.119:16123/play/ch58/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.RCN.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/CanalRCN2023.png/250px-CanalRCN2023.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",RCN
+#EXTINF:-1 tvg-id="Canal.RCN.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/CanalRCN2023.png/250px-CanalRCN2023.png" group-title="Programacion General",RCN
 http://181.78.12.119:16123/play/ch59/index.m3u8
 
-#EXTINF:-1 tvg-id="Telecaribe.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Telecaribe_mas_nuestro_2026.png/330px-Telecaribe_mas_nuestro_2026.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Telecaribe
+#EXTINF:-1 tvg-id="Telecaribe.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Telecaribe_mas_nuestro_2026.png/330px-Telecaribe_mas_nuestro_2026.png" group-title="Programacion General",Telecaribe
 http://181.78.12.119:16123/play/ch60/index.m3u8
