@@ -162,3 +162,33 @@ http://181.78.12.119:16123/play/ch47/index.m3u8
 
 #EXTINF:-1 tvg-id="Cine.Premium" tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-PREMIUM.png" group-title="Programacion General",Cine Premium
 http://181.78.12.119:16123/play/ch49/index.m3u8
+
+#EXTINF:-1 tvg-id="Cine.Hispano" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTqofTDbemVj8qa3Pgq_vvuEFIQEi2wKLnClTT9PO-1w&s" group-title="Programacion General",Cine Hispano
+http://181.78.12.119:16123/play/ch51/index.m3u8
+
+#EXTINF:-1 tvg-id="Cine.Familiar" tvg-logo="https://leg.tv/brand/cine-familiar.png" group-title="Programacion General",Cine Familiar
+http://181.78.12.119:16123/play/ch52/index.m3u8
+
+#EXTINF:-1 tvg-id="Mi.Musica.Reggaeton" tvg-logo="https://www.imdlatam.com/_next/image?url=%2Fmi-musica-reggaeton-logo.png&w=3840&q=75" group-title="Musica",Mi Musica Reggaeton
+http://181.78.12.119:16123/play/ch53/index.m3u8
+
+#EXTINF:-1 tvg-id="Mi.Musica.Romantica" tvg-logo="https://static.wikia.nocookie.net/rarter/images/3/3d/Osoaoaoaoaoaoaoaooa.png/revision/latest?cb=20240430152413" group-title="Musica",Mi Musica Romantica
+http://181.78.12.119:16123/play/ch54/index.m3u8
+
+#EXTINF:-1 tvg-id="Mi.Musica.Salsa" tvg-logo="https://static.wikia.nocookie.net/rarter/images/9/95/Lalalalalalalalalalla.png/revision/latest/scale-to-width-down/1200?cb=20240430152412" group-title="Musica",Mi Musica Salsa
+http://181.78.12.119:16123/play/ch55/index.m3u8
+
+#EXTINF:-1 tvg-id="Mi.Musica.Popular" tvg-logo="https://static.wikia.nocookie.net/rarter/images/2/22/Iskskskskakak.png/revision/latest/scale-to-width-down/250?cb=20240430215639" group-title="Musica",Mi Musica Popular
+http://181.78.12.119:16123/play/ch56/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.De.Película.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/250px-DPel%C3%ADcula_2021.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Progracion General",D Pelicula
+http://181.78.12.119:16123/play/ch57/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.Caracol.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CaracolTV2025.png/250px-CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Progracion General",Caracol
+http://181.78.12.119:16123/play/ch58/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.RCN.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/CanalRCN2023.png/250px-CanalRCN2023.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Progracion General",RCN
+http://181.78.12.119:16123/play/ch59/index.m3u8
+
+#EXTINF:-1 tvg-id="Telecaribe.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Telecaribe_mas_nuestro_2026.png/330px-Telecaribe_mas_nuestro_2026.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Progracion General",Telecaribe
+http://181.78.12.119:16123/play/ch60/index.m3u8
