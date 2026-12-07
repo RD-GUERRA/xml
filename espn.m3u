@@ -148,7 +148,7 @@ http://181.78.12.119:16123/play/ch42/index.m3u8
 #EXTINF:-1 tvg-id="TeleSur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/120px-TeleSUR_logo_%28textless%29.svg.png" group-title="Noticias",TeleSur
 http://181.78.12.119:16123/play/ch43/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Las.Estrellas.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png" group-title="Programacion General",Las Estrellas
+#EXTINF:-1 tvg-id="Canal.Las.Estrellas.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Canal_2_%28Las_Estrellas_2017%29.svg/250px-Canal_2_%28Las_Estrellas_2017%29.svg.png" group-title="Programacion General",Las Estrellas
 http://181.78.12.119:16123/play/ch44/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.TLNovelas.(Chile).cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tlnovelas_logo_2021.png/120px-Tlnovelas_logo_2021.png" group-title="Programacion General",TLNovelas
