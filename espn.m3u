@@ -149,3 +149,21 @@ http://181.78.12.119:16123/play/ch39/index.m3u8
 
 #EXTINF:-1 tvg-id="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/New_EWTN_logo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="Religioso",EWTN
 http://181.78.12.119:16123/play/ch40/index.m3u8
+
+#EXTINF:-1 tvg-id="La Kalle" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Programacion General",La Kalle
+http://181.78.12.119:16123/play/ch41/index.m3u8
+
+#EXTINF:-1 tvg-id="City TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",City TV
+http://181.78.12.119:16123/play/ch42/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleSur" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/120px-TeleSUR_logo_%28textless%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Noticias",TeleSur
+http://181.78.12.119:16123/play/ch43/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.Las.Estrellas.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Citytv_Bogota.svg/250px-Citytv_Bogota.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Las Estrellas
+http://181.78.12.119:16123/play/ch44/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.TLNovelas.(Chile).cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tlnovelas_logo_2021.png/120px-Tlnovelas_logo_2021.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",TLNovelas
+http://181.78.12.119:16123/play/ch45/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.Golden.Premier.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/250px-Canal_Golden_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Programacion General",Golden Premier
+http://181.78.12.119:16123/play/ch46/index.m3u8
